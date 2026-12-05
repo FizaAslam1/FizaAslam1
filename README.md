@@ -134,7 +134,7 @@
         <li>🔧 Proactive failure detection</li>
         <li>✅ 99% prediction accuracy</li>
         <li>⚡ Zero missed failures</li>
-        <li>🚀 Real-time monitoring</li>
+        <li>🚀 Real-Time monitoring</li>
       </ul>
       <p><strong>Accuracy:</strong> 99% | <strong>Tech:</strong> Random Forest, ML</p>
     </td>
